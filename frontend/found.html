@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Playfair+Display:wght@600&display=swap" rel="stylesheet"><script src="env.js"></script><link rel="stylesheet" href="css/styles.css"><title>Found Items | Campus Find</title></head>
+<body data-type="found"><main class="container"><div class="page-head"><p class="eyebrow">Campus listings</p><h1>Found items</h1><p class="muted">Items found on campus. If one is yours, submit an ownership claim.</p></div>
+<div class="filters"><input id="q" type="search" placeholder="Search by name or description" aria-label="Search items">
+<select id="category" aria-label="Category"></select>
+<select id="status" aria-label="Status"><option value="">Any status</option><option value="open">Open</option><option value="claim_pending">Claim pending</option><option value="resolved">Resolved</option></select>
+<select id="sort" aria-label="Sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="date">By event date</option><option value="category">By category</option></select></div>
+<div id="chips" class="chips" role="group" aria-label="Campus location filter"></div>
+<p id="count" class="muted small" aria-live="polite"></p>
+<div id="grid" class="grid"></div>
+<div class="pager"><button id="prev" class="btn btn-ghost">Previous</button><span id="pageInfo" class="muted small"></span><button id="next" class="btn btn-ghost">Next</button></div></main>
+<script type="module" src="js/items-page.js"></script></body></html>

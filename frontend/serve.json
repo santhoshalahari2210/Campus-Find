@@ -1,0 +1,56 @@
+{
+ "cleanUrls": false,
+ "redirects": [
+  {
+   "source": "/",
+   "destination": "/index.html",
+   "type": 302
+  }
+ ],
+ "rewrites": [
+  {
+   "source": "/login",
+   "destination": "/login.html"
+  },
+  {
+   "source": "/register",
+   "destination": "/register.html"
+  },
+  {
+   "source": "/lost",
+   "destination": "/lost.html"
+  },
+  {
+   "source": "/found",
+   "destination": "/found.html"
+  },
+  {
+   "source": "/item",
+   "destination": "/item.html"
+  },
+  {
+   "source": "/report-lost",
+   "destination": "/report-lost.html"
+  },
+  {
+   "source": "/report-found",
+   "destination": "/report-found.html"
+  },
+  {
+   "source": "/claim",
+   "destination": "/claim.html"
+  },
+  {
+   "source": "/dashboard",
+   "destination": "/dashboard.html"
+  },
+  {
+   "source": "/admin",
+   "destination": "/admin.html"
+  },
+  {
+   "source": "/edit-item",
+   "destination": "/edit-item.html"
+  }
+ ]
+}

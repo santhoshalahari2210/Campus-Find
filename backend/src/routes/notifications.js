@@ -1,0 +1,10 @@
+import { Router } from 'express';
+import { param } from 'express-validator';
+import { listNotifications, markRead } from '../controllers/notificationController.js';
+import { protect } from '../middleware/auth.js';
+import { validate } from '../middleware/validate.js';
+const r = Router();
+r.use(protect);
+r.get('/', listNotifications);
+r.patch('/:id/read', param('id').isMongoId(), validate, markRead);
+export default r;

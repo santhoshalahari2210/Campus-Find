@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<meta name="description" content="Campus Find: the lost and found portal for Sai University students.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<script src="env.js"></script><link rel="stylesheet" href="css/styles.css"><title>Campus Find | Lost &amp; Found</title></head>
+<body>
+<main id="main">
+<section class="hero" id="hero" aria-labelledby="heroTitle">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="hero-copy">
+    <p class="eyebrow">Sai University</p>
+    <h1 id="heroTitle">Lost something? Let's bring it back.</h1>
+    <p class="hero-sub">One campus. One community. Every belonging matters.</p>
+    <form class="hero-search" id="heroSearch" role="search"><label class="visually-hidden" for="heroQ">Search lost and found items</label><input id="heroQ" name="q" type="search" maxlength="100" placeholder="Search for a bag, keys, laptop..." autocomplete="off"><button class="btn btn-primary" type="submit">Search</button></form>
+    <div class="hero-actions"><a class="btn btn-primary" href="report-lost.html">Report Lost Item</a><a class="btn btn-ghost" href="report-found.html">Report Found Item</a><a class="btn btn-ghost" href="lost.html">Explore Items</a></div>
+  </div>
+  <p class="scene-status" id="sceneStatus" role="status"><span class="spinner" aria-hidden="true"></span><span id="sceneStatusText">Loading 3D campus...</span></p>
+  <button class="scene-toggle" id="sceneToggle" type="button" aria-pressed="false" hidden>Pause motion</button>
+</section>
+
+<section class="section reveal" aria-label="Campus Find in numbers"><div class="container"><div class="home-stats" id="homeStats">
+  <div><strong data-k="total">-</strong><span>Items reported</span></div><div><strong data-k="lost">-</strong><span>Lost reports</span></div>
+  <div><strong data-k="found">-</strong><span>Found reports</span></div><div><strong data-k="resolved">-</strong><span>Reunited with owners</span></div></div></div></section>
+
+<section class="section reveal" aria-labelledby="catTitle"><div class="container"><p class="eyebrow">Browse</p><h2 id="catTitle">Search by category</h2><div class="cat-grid" id="cats"></div></div></section>
+
+<section class="section reveal" aria-labelledby="recentLost"><div class="container"><div class="section-head"><div><p class="eyebrow">Latest</p><h2 id="recentLost">Recently lost</h2></div><a class="btn btn-ghost" href="lost.html">View all lost items</a></div><div class="grid" id="lostGrid" aria-live="polite"></div></div></section>
+<section class="section reveal" aria-labelledby="recentFound"><div class="container"><div class="section-head"><div><p class="eyebrow">Latest</p><h2 id="recentFound">Recently found</h2></div><a class="btn btn-ghost" href="found.html">View all found items</a></div><div class="grid" id="foundGrid" aria-live="polite"></div></div></section>
+
+<section class="section reveal band" aria-labelledby="howTitle"><div class="container"><p class="eyebrow">Simple and secure</p><h2 id="howTitle">How it works</h2>
+  <ol class="steps"><li><span class="step-n">1</span><h3>Report</h3><p>Tell us what you lost or found, where, and when. Add a photo if you have one.</p></li>
+  <li><span class="step-n">2</span><h3>Match</h3><p>Browse listings or check suggested matches. A suggestion is a hint, never proof of ownership.</p></li>
+  <li><span class="step-n">3</span><h3>Claim and recover</h3><p>Describe details only the owner would know. An administrator reviews the claim before anything is handed over.</p></li></ol></div></section>
+</main>
+<noscript><p class="container">Campus Find needs JavaScript to load listings.</p></noscript>
+<script type="module" src="js/home-page.js"></script></body></html>

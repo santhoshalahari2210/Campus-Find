@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="env.js"></script><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Playfair+Display:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css"><title>Edit listing | Campus Find</title></head>
+<body><main class="auth-wrap"><section class="card wide">
+<p class="eyebrow">Edit</p><h1>Edit your listing</h1><p class="muted">Change only what is wrong. Ownership and listing type cannot be changed.</p>
+<form id="editForm" novalidate><div id="formError" class="form-error" role="alert" hidden></div>
+<div class="field"><label for="title">Item name</label><input id="title" name="title" maxlength="100" required><div class="err" data-err="title" aria-live="polite"></div></div>
+<div class="two"><div class="field"><label for="category">Category</label><select id="category" name="category" required></select><div class="err" data-err="category" aria-live="polite"></div></div>
+<div class="field"><label for="location">Campus location</label><select id="location" name="location" required></select><div class="err" data-err="location" aria-live="polite"></div></div></div>
+<div class="field"><label for="eventDate">Date</label><input id="eventDate" name="eventDate" type="date" required><div class="err" data-err="eventDate" aria-live="polite"></div></div>
+<div class="field"><label for="description">Description</label><textarea id="description" name="description" maxlength="1000" required></textarea><div class="err" data-err="description" aria-live="polite"></div></div>
+<div class="field"><label for="image">Replace photo (optional, JPG/PNG/WEBP up to 3MB)</label><input id="image" name="image" type="file" accept="image/jpeg,image/png,image/webp"><div id="preview"></div></div>
+<button class="btn btn-primary" type="submit">Save changes</button><a class="btn btn-ghost" id="cancel" href="dashboard.html">Cancel</a></form>
+<p id="loadError" class="form-error" role="alert" hidden></p></section></main>
+<script type="module" src="js/edit-page.js"></script></body></html>

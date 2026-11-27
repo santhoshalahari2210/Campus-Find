@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Playfair+Display:wght@600&display=swap" rel="stylesheet"><script src="env.js"></script><link rel="stylesheet" href="css/styles.css"><title>Create account | Campus Find</title></head>
+<body data-page="register"><main class="auth-wrap"><section class="card">
+<p class="eyebrow">Join Campus Find</p><h1>Create your account</h1><p class="muted">Use your university email to report and claim belongings.</p>
+<form id="authForm" novalidate><div id="formError" class="form-error" role="alert" hidden></div>
+<div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required><div class="err" data-err="name"></div></div>
+<div class="field"><label for="email">University email</label><input id="email" name="email" type="email" autocomplete="email" required><div class="err" data-err="email"></div></div>
+<div class="field"><label for="password">Password</label><div class="input-row"><input id="password" name="password" type="password" autocomplete="new-password" required><button type="button" class="toggle" data-toggle="password" aria-pressed="false">Show</button></div>
+<div id="strength" data-level="0"><span class="strength-label"></span></div><div class="err" data-err="password"></div></div>
+<div class="field"><label for="confirmPassword">Confirm password</label><div class="input-row"><input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" required><button type="button" class="toggle" data-toggle="confirmPassword" aria-pressed="false">Show</button></div><div class="err" data-err="confirmPassword"></div></div>
+<button class="btn btn-primary" type="submit">Create account</button></form>
+<p class="switch">Already registered? <a href="login.html">Log in</a></p></section></main>
+<script type="module" src="js/auth-pages.js"></script></body></html>

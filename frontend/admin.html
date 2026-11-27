@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="env.js"></script><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Playfair+Display:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css"><title>Admin | Campus Find</title></head>
+<body><main class="container" id="main"><div class="page-head"><p class="eyebrow">Administration</p><h1>Admin dashboard</h1><p class="muted">Review ownership claims and manage listings.</p></div>
+<div id="stats" class="stats" aria-label="Summary"></div>
+<div id="charts" class="charts"></div>
+<h2 id="claimsHeading">Claims</h2>
+<div class="filters-inline"><label for="claimFilter" class="small muted">Show claims</label><select id="claimFilter"><option value="pending">Pending</option><option value="approved">Approved</option><option value="rejected">Rejected</option><option value="">All</option></select></div>
+<div id="claimList" aria-live="polite" aria-labelledby="claimsHeading"></div>
+<h2 style="margin-top:2.5rem">All listings</h2><div id="itemList"></div>
+<p id="liveMsg" class="visually-hidden" role="status" aria-live="polite"></p></main>
+<script type="module" src="js/admin-page.js"></script></body></html>

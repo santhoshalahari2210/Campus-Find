@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="env.js"></script><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Playfair+Display:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css"><title>Dashboard | Campus Find</title></head>
+<body><main class="container" id="main"><div class="page-head"><p class="eyebrow">Your space</p><h1 id="hello">Dashboard</h1><p class="muted">Track your reports, claims and notifications.</p></div>
+<div id="stats" class="stats" aria-label="Summary"></div>
+<div class="tabs" role="tablist" aria-label="Dashboard sections">
+<button class="tab" role="tab" id="tab-reports" aria-controls="reports" aria-selected="true" tabindex="0">My reports</button>
+<button class="tab" role="tab" id="tab-claims" aria-controls="claims" aria-selected="false" tabindex="-1">My claims</button>
+<button class="tab" role="tab" id="tab-notes" aria-controls="notes" aria-selected="false" tabindex="-1">Notifications <span id="unread" class="badge pending" hidden></span></button>
+<button class="tab" role="tab" id="tab-activity" aria-controls="activity" aria-selected="false" tabindex="-1">Recent activity</button></div>
+<section id="reports" class="pane" role="tabpanel" aria-labelledby="tab-reports" tabindex="0"></section>
+<section id="claims" class="pane" role="tabpanel" aria-labelledby="tab-claims" tabindex="0" hidden></section>
+<section id="notes" class="pane" role="tabpanel" aria-labelledby="tab-notes" tabindex="0" hidden></section>
+<section id="activity" class="pane" role="tabpanel" aria-labelledby="tab-activity" tabindex="0" hidden></section>
+<p id="liveMsg" class="visually-hidden" role="status" aria-live="polite"></p></main>
+<script type="module" src="js/dashboard-page.js"></script></body></html>

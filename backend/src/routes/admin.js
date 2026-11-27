@@ -1,0 +1,12 @@
+import { Router } from 'express';
+import { body, param } from 'express-validator';
+import { stats, listClaims, reviewClaim, listAllItems } from '../controllers/adminController.js';
+import { protect, adminOnly } from '../middleware/auth.js';
+import { validate } from '../middleware/validate.js';
+const r = Router();
+r.use(protect, adminOnly);
+r.get('/stats', stats);
+r.get('/claims', listClaims);
+r.patch('/claims/:id', [param('id').isMongoId().withMessage('Invalid claim id'), body('status').isIn(['approved', 'rejected']).withMessage('status must be approved or rejected'), body('adminNote').optional().trim().isLength({ max: 300 }).escape()], validate, reviewClaim);
+r.get('/items', listAllItems);
+export default r;
